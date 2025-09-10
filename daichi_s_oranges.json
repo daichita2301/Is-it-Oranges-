@@ -1,0 +1,107 @@
+{
+  "project": {
+    "id": "lqew5p",
+    "name": "Daichi's Oranges",
+    "creationTs": 1757522772962,
+    "lastModifiedTs": 1757523539529
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "mobilenet_soqtmp",
+        "nodeSpecId": "mobilenet",
+        "customData": {
+          "previewX": 480,
+          "previewY": 16,
+          "previewWidth": 320,
+          "previewHeight": 240
+        },
+        "uiData": {
+          "posX": 528,
+          "posY": 160,
+          "width": 259.67529296875,
+          "height": 105,
+          "selected": false
+        },
+        "propValues": {
+          "version": "2"
+        },
+        "incomingEdges": {
+          "image": [
+            {
+              "sourceNodeId": "input_image_hkdqj7",
+              "outputId": "image"
+            }
+          ]
+        }
+      },
+      {
+        "id": "classification_visualizer_b0ojun",
+        "nodeSpecId": "classification_visualizer",
+        "customData": {
+          "initialWidth": 240,
+          "initialHeight": 320,
+          "previewX": 624,
+          "previewY": 32,
+          "previewWidth": 240,
+          "previewHeight": 320
+        },
+        "uiData": {
+          "posX": 896,
+          "posY": 160,
+          "width": 191.76171875,
+          "height": 105,
+          "selected": false
+        },
+        "propValues": {
+          "hidePreview": false
+        },
+        "incomingEdges": {
+          "result": [
+            {
+              "sourceNodeId": "mobilenet_soqtmp",
+              "outputId": "classificationResult"
+            }
+          ]
+        }
+      },
+      {
+        "id": "input_image_hkdqj7",
+        "nodeSpecId": "input_image",
+        "customData": {
+          "initialWidth": 448,
+          "initialHeight": 240,
+          "previewX": 32,
+          "previewY": 16,
+          "previewWidth": 448,
+          "previewHeight": 240
+        },
+        "uiData": {
+          "posX": 208,
+          "posY": 160,
+          "width": 176,
+          "height": 180,
+          "selected": false
+        },
+        "propValues": {
+          "urls": [
+            "image=1mia7c",
+            "image=vp6dyf",
+            "image=l3km5a",
+            "image=sy4q08",
+            "image=wazpo5",
+            "image=1h9ioa",
+            "image=syb8u8"
+          ],
+          "gridColumnCount": 4,
+          "allowUserUpload": true,
+          "selectedImageUrl": "image=1h9ioa",
+          "hidePreview": false
+        }
+      }
+    ]
+  },
+  "customNodeUrls": [
+    "https://storage.googleapis.com/tfweb/visualblocks-github-bundles/@visualblocks/gemini@latest/dist/bundle.js"
+  ]
+}
